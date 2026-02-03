@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admission Form</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{margin:0;font-family:Arial;background:#f2f6ff;}
+.header{display:flex;justify-content:space-between;align-items:center;padding:12px 40px;background:linear-gradient(to right,#004aad,#0066ff);color:white;flex-wrap:wrap;}
+.logo-name{display:flex;align-items:center;}
+.logo-name img{width:70px;margin-right:12px;border-radius:10px;}
+.menu{display:flex;gap:15px;}
+.menu a{color:white;text-decoration:none;font-weight:bold;padding:6px 12px;border-radius:5px;}
+
+.form-box{width:60%;margin:40px auto;background:white;padding:30px;border-radius:12px;box-shadow:0 0 12px #ccc;}
+.form-box h2{text-align:center;color:#004aad;}
+
+input, select, textarea{
+width:100%;
+padding:10px;
+margin:8px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+background:#004aad;
+color:white;
+padding:10px;
+border:none;
+border-radius:5px;
+width:100%;
+font-size:16px;
+font-weight:bold;
+}
+
+button:hover{background:#002f6c;color:yellow;}
+
+.footer{background:#004aad;color:white;text-align:center;padding:15px;margin-top:40px;}
+
+@media(max-width:768px){
+.header{flex-direction:column;text-align:center;}
+.menu{justify-content:center;flex-wrap:wrap;}
+.form-box{width:90%;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <div class="logo-name">
+    <img src="logo.png">
+    <h1>Our School</h1>
+  </div>
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="admission.html">Admission</a>
+  </div>
+</div>
+
+<div class="form-box">
+<h2>Admission Form</h2>
+
+<form>
+<input type="text" placeholder="Student Name" required>
+<input type="text" placeholder="Father's Name">
+<input type="text" placeholder="Mother's Name">
+<input type="number" placeholder="Age">
+<select>
+<option>Select Class</option>
+<option>Class 6</option>
+<option>Class 7</option>
+<option>Class 8</option>
+</select>
+<textarea placeholder="Address"></textarea>
+<button type="submit">Submit Application</button>
+</form>
+</div>
+
+<div class="footer">
+<p>© 2026 Our School</p>
+</div>
+
+</body>
+</html>
